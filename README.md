@@ -7,6 +7,10 @@ What does a city sound like to someone who grew up in its ruins? How does a tour
 
 [Download the latest release](https://github.com/PaiBolla/Dragon-Universe-Expanded/releases/latest) · [Report a bug](https://github.com/PaiBolla/Dragon-Universe-Expanded/issues/new/choose)
 
+## [Watch the launch trailer](https://youtu.be/YSnVQzypWvg)
+
+[![Watch Dragon Universe Expanded 1.0 on YouTube](https://i.ytimg.com/vi/YSnVQzypWvg/maxresdefault.jpg)](https://youtu.be/YSnVQzypWvg)
+
 ## Getting started
 
 Built for [NovaPowers' Budokai 3 HD Collection Recomp](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection) on Windows, version 1.5.7.2 with US game data. Bring your own working game setup. English audio is recommended. Some scenes use existing voice clips. New dialogue is often text only.
