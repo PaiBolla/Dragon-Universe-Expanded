@@ -63,3 +63,5 @@ Save manually before major transitions when possible. Avoid enabling two mods fo
 For bug reports, include the fighter, last encounter, game build, language, active mods and whether you started fresh or loaded a save. A screenshot or short clip helps. Please keep spoilers out of public report titles.
 
 Unofficial fan project. Thanks to NovaPowers for the Recomp, mod tools and campaign reconstruction work. The pack includes fan-authored scenarios and does not claim that every scene was recovered from the game.
+
+[Watch more videos by PaiBolla](https://www.youtube.com/channel/UCFrSXNH43XoYbUvXeSCPn6A)
