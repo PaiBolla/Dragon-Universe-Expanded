@@ -1,3 +1,5 @@
+![Dragon Universe Expanded](banner.png)
+
 # Dragon Universe Expanded
 **Version 1.0 • 27 additional Dragon Universe campaigns**
 
